@@ -1,0 +1,6 @@
+[console_scripts]
+netshield-evaluate = src.evaluate:run
+netshield-predict = src.predict:main
+netshield-preprocess = src.preprocess:run
+netshield-sniff = src.live_sniffer:main
+netshield-train = src.train:run
